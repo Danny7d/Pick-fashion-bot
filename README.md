@@ -11,7 +11,7 @@ reply is routed back to the right customer automatically.
 ## How it works
 
 ```
-Website  ──POST /api/support-request──┐
+Website  ──POST /api/support-request──────┐
                                      ├──► forward to ADMIN_GROUP_ID ──► admin replies ──► customer
 Customer ──── Telegram DM ───────────┘
 ```
