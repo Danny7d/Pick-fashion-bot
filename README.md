@@ -11,7 +11,7 @@ reply is routed back to the right customer automatically.
 ## How it works
 
 ```
-Website  ──POST /api/support-request──────┐
+Website  ──POST /api/support-request────────┐
                                      ├──► forward to ADMIN_GROUP_ID ──► admin replies ──► customer
 Customer ──── Telegram DM ───────────┘
 ```
@@ -55,6 +55,7 @@ Talk to [@BotFather](https://t.me/BotFather), create a bot, and copy its token.
 
 Bots in groups only see messages that mention them unless privacy mode is off.
 Send `/setprivacy` to BotFather, pick your bot, and choose **Disable**.
+Note: this is required for the bot to see admin replies in the group.
 
 ### 3. Collect your IDs
 
