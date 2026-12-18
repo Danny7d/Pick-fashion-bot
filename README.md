@@ -162,7 +162,8 @@ IDs and should never be committed.
 
 Customer messages are throttled in memory (15 per minute per customer, with a
 short minimum gap between messages) so the admin group cannot be flooded. The
-customer is told once per window when they are being throttled.
+customer is told once per window when they are being throttled. This helps keep
+the support channel usable during busy periods.
 
 ## Running 24/7
 
