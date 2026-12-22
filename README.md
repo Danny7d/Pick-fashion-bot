@@ -11,7 +11,7 @@ reply is routed back to the right customer automatically.
 ## How it works
 
 ```
-Website  ──POST /api/support-request──────┐
+Website  ──POST /api/support-request────────┐
                                      ├──► forward to ADMIN_GROUP_ID ──► admin replies ──► customer
 Customer ──── Telegram DM ───────────┘
 ```
@@ -156,7 +156,7 @@ on first run and covered by the schema in `database/schema.sql`. Two tables:
 There is **no** Supabase or other external database in this bot.
 
 `.db`, `.db-wal` and `.db-shm` files are gitignored: they contain real customer
-IDs and should never be committed.
+IDs and should never be committed. Always keep the database local to your deployment and do not add it to version control even for testing.
 
 ## Rate limiting
 
